@@ -1,0 +1,230 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@600&amp;display=swap">
+<style>
+body{margin:0;background:#f4f7fa}
+a{color:#1b3a8c}a:hover{color:#142c6b}
+.nav a{color:#52607a;text-decoration:none}.nav a:hover{color:#0f1b2d;background:#fff}
+td,th{font-variant-numeric:tabular-nums}
+</style>
+</head><body>
+
+<div style="min-height:1240px;display:flex;flex-wrap:wrap;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#0f1b2d;background:#f4f7fa">
+  <nav class="nav" aria-label="Principal" style="flex:0 0 240px;box-sizing:border-box;padding:24px 16px;display:flex;flex-direction:column;gap:4px;border-right:1px solid #d5dce6">
+    <div style="font-size:22px;font-weight:800;letter-spacing:-0.02em;color:#1b3a8c;padding:0 12px 24px">Nutri<span style="color:#0b6f78">Calc</span></div>
+    <a href="Main.dc.html" style="display:flex;align-items:center;gap:12px;height:44px;padding:0 12px;border-radius:10px;font-weight:600;font-size:14px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Inicio</a>
+    <a href="Paciente.dc.html" style="display:flex;align-items:center;gap:12px;height:44px;padding:0 12px;border-radius:10px;font-weight:600;font-size:14px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6"/></svg>Pacientes</a>
+    <a href="Calculadora.dc.html" aria-current="page" style="display:flex;align-items:center;gap:12px;height:44px;padding:0 12px;border-radius:10px;background:#fff;color:#1b3a8c;font-weight:600;font-size:14px;box-shadow:0 1px 2px rgba(15,27,45,.06)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8 6.5h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 18.5h.01M12 18.5h.01M16 18.5h.01"/></svg>Calculadora</a>
+    <a href="Plan.dc.html" style="display:flex;align-items:center;gap:12px;height:44px;padding:0 12px;border-radius:10px;font-weight:600;font-size:14px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v8a2 2 0 0 0 2 2v8M9 3v8a2 2 0 0 1-2 2M7 3v6M17 21V3c-2 1-3 3.5-3 7v4h3"/></svg>Planes</a>
+    <a href="#alimentos" style="display:flex;align-items:center;gap:12px;height:44px;padding:0 12px;border-radius:10px;font-weight:600;font-size:14px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5zM4 19.5A1.5 1.5 0 0 0 5.5 21H20"/></svg>Tabla de alimentos</a>
+    <a href="#mensajes" style="display:flex;align-items:center;gap:12px;height:44px;padding:0 12px;border-radius:10px;font-weight:600;font-size:14px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Mensajes<span style="margin-left:auto;background:#1b3a8c;color:#fff;font-size:12px;border-radius:999px;padding:0 8px;line-height:20px">5</span></a>
+    <div style="margin-top:auto;display:flex;align-items:center;gap:12px;padding:16px 12px 0;border-top:1px solid #d5dce6">
+      <span style="width:36px;height:36px;border-radius:999px;background:#ddf5f6;color:#0b6f78;display:grid;place-items:center;font-weight:700;font-size:13px">LM</span>
+      <div style="font-size:13px;line-height:18px"><div style="font-weight:600">Lic. Laura Mendoza</div><div style="color:#52607a">Céd. 1234567</div></div>
+    </div>
+  </nav>
+
+  <main style="flex:999 1 560px;min-width:0;box-sizing:border-box;padding:32px;display:flex;flex-direction:column;gap:24px">
+    <header style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between">
+      <div>
+        <div style="font-size:13px;color:#52607a"><a href="Paciente.dc.html">Carlos Ramírez</a> / Plan diciembre</div>
+        <h1 style="margin:4px 0 0;font-size:24px;line-height:32px;font-weight:700;letter-spacing:-0.01em">Calculadora nutrimental</h1>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+        <span style="display:inline-flex;align-items:center;height:24px;padding:0 8px;border-radius:6px;background:#fff1d6;color:#9a5b00;font-size:12px;font-weight:600">Borrador</span>
+        <button style="height:44px;padding:0 16px;border-radius:10px;border:1px solid #d5dce6;background:#fff;color:#1b3a8c;font:600 14px 'Plus Jakarta Sans',sans-serif">Guardar borrador</button>
+        <a href="Plan.dc.html" style="display:inline-flex;align-items:center;height:44px;padding:0 16px;border-radius:10px;background:#1b3a8c;color:#fff;font-weight:600;font-size:14px;text-decoration:none">Distribuir por tiempos →</a>
+      </div>
+    </header>
+
+    <section aria-label="Indicadores" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px">
+      <div style="background:#fff;border:1px solid #d5dce6;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:4px"><div style="font-size:12px;font-weight:600;letter-spacing:.04em;color:#52607a">IMC</div><div style="font-size:28px;line-height:32px;font-weight:700">23.9</div><span style="align-self:flex-start;display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:6px;font-size:12px;font-weight:600;background:#e2f3e8;color:#1e7a45">Peso saludable</span></div>
+      <div style="background:#1b3a8c;border-radius:16px;padding:16px;color:#fff;display:flex;flex-direction:column;gap:4px"><div style="font-size:12px;font-weight:600;letter-spacing:.04em;color:#d6def2">ENERGÍA (GET)</div><div style="font-size:28px;line-height:32px;font-weight:700">2087.7<small style="font-size:14px;font-weight:500;color:#d6def2"> kcal</small></div><div style="font-size:13px;color:#d6def2">GEB 1643.9 kcal</div></div>
+      <div style="background:#fff;border:1px solid #d5dce6;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:4px"><div style="font-size:12px;font-weight:600;letter-spacing:.04em;color:#52607a">PROTEÍNA</div><div style="font-size:28px;line-height:32px;font-weight:700">78.3<small style="font-size:14px;font-weight:500;color:#52607a"> g</small></div><div style="font-size:13px;color:#52607a">15 % · 313.2 kcal</div></div>
+      <div style="background:#fff;border:1px solid #d5dce6;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:4px"><div style="font-size:12px;font-weight:600;letter-spacing:.04em;color:#52607a">LÍPIDOS</div><div style="font-size:28px;line-height:32px;font-weight:700">69.6<small style="font-size:14px;font-weight:500;color:#52607a"> g</small></div><div style="font-size:13px;color:#52607a">30 % · 626.3 kcal</div></div>
+      <div style="background:#fff;border:1px solid #d5dce6;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:4px"><div style="font-size:12px;font-weight:600;letter-spacing:.04em;color:#52607a">HCO</div><div style="font-size:28px;line-height:32px;font-weight:700">287.1<small style="font-size:14px;font-weight:500;color:#52607a"> g</small></div><div style="font-size:13px;color:#52607a">55 % · 1148.3 kcal</div></div>
+    </section>
+
+    <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start">
+      <div style="flex:1 1 300px;max-width:400px;min-width:0;display:flex;flex-direction:column;gap:24px">
+        <section style="background:#fff;border:1px solid #d5dce6;border-radius:16px;padding:24px">
+          <h2 style="margin:0 0 16px;font-size:18px;line-height:26px">Datos</h2>
+          <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
+            <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600;color:#52607a">Sexo
+              <select value="M" style="height:44px;padding:0 12px;border:1px solid #d5dce6;border-radius:10px;background:#fff;font:500 15px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"><option value="M" selected>Masculino</option><option value="F">Femenino</option></select></label>
+            <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600;color:#52607a">Edad (años)
+              <input type="number" value="21" style="height:44px;padding:0 12px;border:1px solid #d5dce6;border-radius:10px;font:500 15px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d;box-sizing:border-box;width:100%"></label>
+            <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600;color:#52607a">Peso (kg)
+              <input type="number" value="65" style="height:44px;padding:0 12px;border:1px solid #d5dce6;border-radius:10px;font:500 15px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d;box-sizing:border-box;width:100%"></label>
+            <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600;color:#52607a">Talla (cm)
+              <input type="number" value="165" style="height:44px;padding:0 12px;border:1px solid #d5dce6;border-radius:10px;font:500 15px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d;box-sizing:border-box;width:100%"></label>
+          </div>
+        </section>
+
+        <section style="background:#fff;border:1px solid #d5dce6;border-radius:16px;padding:24px">
+          <h2 style="margin:0 0 16px;font-size:18px;line-height:26px">Gasto energético</h2>
+          <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
+            <label style="grid-column:1 / -1;display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600;color:#52607a">Fórmula GEB
+              <select value="hb" style="height:44px;padding:0 12px;border:1px solid #d5dce6;border-radius:10px;background:#fff;font:500 15px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"><option value="hb" selected>Harris-Benedict</option><option value="ms">Mifflin-St Jeor</option><option value="fao">FAO/OMS</option></select></label>
+            <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600;color:#52607a">ETA (%)
+              <input type="number" value="10" style="height:44px;padding:0 12px;border:1px solid #d5dce6;border-radius:10px;font:500 15px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d;box-sizing:border-box;width:100%"></label>
+            <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600;color:#52607a">AF (%)
+              <input type="number" value="17" style="height:44px;padding:0 12px;border:1px solid #d5dce6;border-radius:10px;font:500 15px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d;box-sizing:border-box;width:100%"></label>
+          </div>
+          <div style="margin-top:16px;padding:12px 16px;border-radius:10px;background:#f4f7fa;font-size:13px;line-height:20px;color:#52607a">GET = GEB × (1 + ETA + AF) = <b style="color:#0f1b2d">2087.7 kcal</b></div>
+        </section>
+
+        <section style="background:#fff;border:1px solid #d5dce6;border-radius:16px;padding:24px">
+          <h2 style="margin:0 0 16px;font-size:18px;line-height:26px">Macronutrimentos</h2>
+          <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px">
+            <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600;color:#52607a">Prot. %<input type="number" value="15" style="height:44px;padding:0 12px;border:1px solid #d5dce6;border-radius:10px;font:500 15px 'Plus Jakarta Sans',sans-serif;box-sizing:border-box;width:100%"></label>
+            <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600;color:#52607a">Líp. %<input type="number" value="30" style="height:44px;padding:0 12px;border:1px solid #d5dce6;border-radius:10px;font:500 15px 'Plus Jakarta Sans',sans-serif;box-sizing:border-box;width:100%"></label>
+            <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600;color:#52607a">HCO %<input type="number" value="55" style="height:44px;padding:0 12px;border:1px solid #d5dce6;border-radius:10px;font:500 15px 'Plus Jakarta Sans',sans-serif;box-sizing:border-box;width:100%"></label>
+          </div>
+          <div style="margin-top:12px;font-size:13px;line-height:18px;font-weight:600;color:#1e7a45">Suma 100 % ✓</div>
+        </section>
+      </div>
+
+      <section style="flex:2 1 560px;min-width:0;background:#fff;border:1px solid #d5dce6;border-radius:16px;padding:24px">
+        <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:16px">
+          <h2 style="margin:0;font-size:18px;line-height:26px">Cuadro dietosintético</h2>
+          <span style="display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 8px;border-radius:6px;font-size:12px;font-weight:600;background:#e2f3e8;color:#1e7a45">Adecuado: 95–105 % en todo</span>
+        </div>
+        <div style="overflow-x:auto;border:1px solid #d5dce6;border-radius:12px">
+          <table style="width:100%;border-collapse:collapse;font-size:13px;line-height:18px;min-width:560px">
+            <thead><tr style="background:#f4f7fa;color:#52607a;font-size:12px;letter-spacing:.04em">
+              <th style="text-align:left;padding:10px 12px;font-weight:600">GRUPO</th><th style="text-align:left;font-weight:600">SUBGRUPO</th><th style="font-weight:600">EQUIV.</th><th style="text-align:right;font-weight:600">KCAL</th><th style="text-align:right;font-weight:600">PROT G</th><th style="text-align:right;font-weight:600">LÍP G</th><th style="text-align:right;padding-right:12px;font-weight:600">HCO G</th></tr></thead>
+            <tbody>
+              
+                <tr style="border-top:1px solid #d5dce6">
+                  <td style="padding:4px 12px;font-weight:600">Verduras</td>
+                  <td style="color:#52607a"></td>
+                  <td style="text-align:center;padding:4px"><input type="number" min="0" step="0.5" value="4" aria-label="Equivalentes de Verduras" style="width:56px;height:30px;box-sizing:border-box;text-align:center;border:1px solid #ddf5f6;border-radius:6px;background:#ddf5f6;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"></td>
+                  <td style="text-align:right;color:#0f1b2d">100.0</td><td style="text-align:right;color:#0f1b2d">8.0</td><td style="text-align:right;color:#0f1b2d">0.0</td><td style="text-align:right;padding-right:12px;color:#0f1b2d">16.0</td>
+                </tr>
+              
+                <tr style="border-top:1px solid #d5dce6">
+                  <td style="padding:4px 12px;font-weight:600">Frutas</td>
+                  <td style="color:#52607a"></td>
+                  <td style="text-align:center;padding:4px"><input type="number" min="0" step="0.5" value="4" aria-label="Equivalentes de Frutas" style="width:56px;height:30px;box-sizing:border-box;text-align:center;border:1px solid #ddf5f6;border-radius:6px;background:#ddf5f6;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"></td>
+                  <td style="text-align:right;color:#0f1b2d">240.0</td><td style="text-align:right;color:#0f1b2d">0.0</td><td style="text-align:right;color:#0f1b2d">0.0</td><td style="text-align:right;padding-right:12px;color:#0f1b2d">60.0</td>
+                </tr>
+              
+                <tr style="border-top:1px solid #d5dce6">
+                  <td style="padding:4px 12px;font-weight:600">Cereales y tubérculos</td>
+                  <td style="color:#52607a">Sin grasa</td>
+                  <td style="text-align:center;padding:4px"><input type="number" min="0" step="0.5" value="9" aria-label="Equivalentes de Cereales y tubérculos Sin grasa" style="width:56px;height:30px;box-sizing:border-box;text-align:center;border:1px solid #ddf5f6;border-radius:6px;background:#ddf5f6;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"></td>
+                  <td style="text-align:right;color:#0f1b2d">630.0</td><td style="text-align:right;color:#0f1b2d">18.0</td><td style="text-align:right;color:#0f1b2d">0.0</td><td style="text-align:right;padding-right:12px;color:#0f1b2d">135.0</td>
+                </tr>
+              
+                <tr style="border-top:1px solid #eef2f6">
+                  <td style="padding:4px 12px;font-weight:600"></td>
+                  <td style="color:#52607a">Con grasa</td>
+                  <td style="text-align:center;padding:4px"><input type="number" min="0" step="0.5" value="1" aria-label="Equivalentes de Cereales y tubérculos Con grasa" style="width:56px;height:30px;box-sizing:border-box;text-align:center;border:1px solid #ddf5f6;border-radius:6px;background:#ddf5f6;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"></td>
+                  <td style="text-align:right;color:#0f1b2d">115.0</td><td style="text-align:right;color:#0f1b2d">2.0</td><td style="text-align:right;color:#0f1b2d">5.0</td><td style="text-align:right;padding-right:12px;color:#0f1b2d">15.0</td>
+                </tr>
+              
+                <tr style="border-top:1px solid #d5dce6">
+                  <td style="padding:4px 12px;font-weight:600">Leguminosas</td>
+                  <td style="color:#52607a"></td>
+                  <td style="text-align:center;padding:4px"><input type="number" min="0" step="0.5" value="1" aria-label="Equivalentes de Leguminosas" style="width:56px;height:30px;box-sizing:border-box;text-align:center;border:1px solid #ddf5f6;border-radius:6px;background:#ddf5f6;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"></td>
+                  <td style="text-align:right;color:#0f1b2d">120.0</td><td style="text-align:right;color:#0f1b2d">8.0</td><td style="text-align:right;color:#0f1b2d">1.0</td><td style="text-align:right;padding-right:12px;color:#0f1b2d">20.0</td>
+                </tr>
+              
+                <tr style="border-top:1px solid #d5dce6">
+                  <td style="padding:4px 12px;font-weight:600">Origen animal</td>
+                  <td style="color:#52607a">Muy bajo en grasa</td>
+                  <td style="text-align:center;padding:4px"><input type="number" min="0" step="0.5" value="0" aria-label="Equivalentes de Origen animal Muy bajo en grasa" style="width:56px;height:30px;box-sizing:border-box;text-align:center;border:1px solid #ddf5f6;border-radius:6px;background:#ddf5f6;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"></td>
+                  <td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;padding-right:12px;color:#52607a">0.0</td>
+                </tr>
+              
+                <tr style="border-top:1px solid #eef2f6">
+                  <td style="padding:4px 12px;font-weight:600"></td>
+                  <td style="color:#52607a">Bajo en grasa</td>
+                  <td style="text-align:center;padding:4px"><input type="number" min="0" step="0.5" value="3" aria-label="Equivalentes de Origen animal Bajo en grasa" style="width:56px;height:30px;box-sizing:border-box;text-align:center;border:1px solid #ddf5f6;border-radius:6px;background:#ddf5f6;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"></td>
+                  <td style="text-align:right;color:#0f1b2d">165.0</td><td style="text-align:right;color:#0f1b2d">21.0</td><td style="text-align:right;color:#0f1b2d">9.0</td><td style="text-align:right;padding-right:12px;color:#0f1b2d">0.0</td>
+                </tr>
+              
+                <tr style="border-top:1px solid #eef2f6">
+                  <td style="padding:4px 12px;font-weight:600"></td>
+                  <td style="color:#52607a">Moderado en grasa</td>
+                  <td style="text-align:center;padding:4px"><input type="number" min="0" step="0.5" value="1" aria-label="Equivalentes de Origen animal Moderado en grasa" style="width:56px;height:30px;box-sizing:border-box;text-align:center;border:1px solid #ddf5f6;border-radius:6px;background:#ddf5f6;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"></td>
+                  <td style="text-align:right;color:#0f1b2d">75.0</td><td style="text-align:right;color:#0f1b2d">7.0</td><td style="text-align:right;color:#0f1b2d">5.0</td><td style="text-align:right;padding-right:12px;color:#0f1b2d">0.0</td>
+                </tr>
+              
+                <tr style="border-top:1px solid #eef2f6">
+                  <td style="padding:4px 12px;font-weight:600"></td>
+                  <td style="color:#52607a">Alto en grasa</td>
+                  <td style="text-align:center;padding:4px"><input type="number" min="0" step="0.5" value="0" aria-label="Equivalentes de Origen animal Alto en grasa" style="width:56px;height:30px;box-sizing:border-box;text-align:center;border:1px solid #ddf5f6;border-radius:6px;background:#ddf5f6;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"></td>
+                  <td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;padding-right:12px;color:#52607a">0.0</td>
+                </tr>
+              
+                <tr style="border-top:1px solid #d5dce6">
+                  <td style="padding:4px 12px;font-weight:600">Leche</td>
+                  <td style="color:#52607a">Descremada</td>
+                  <td style="text-align:center;padding:4px"><input type="number" min="0" step="0.5" value="0" aria-label="Equivalentes de Leche Descremada" style="width:56px;height:30px;box-sizing:border-box;text-align:center;border:1px solid #ddf5f6;border-radius:6px;background:#ddf5f6;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"></td>
+                  <td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;padding-right:12px;color:#52607a">0.0</td>
+                </tr>
+              
+                <tr style="border-top:1px solid #eef2f6">
+                  <td style="padding:4px 12px;font-weight:600"></td>
+                  <td style="color:#52607a">Semidescremada</td>
+                  <td style="text-align:center;padding:4px"><input type="number" min="0" step="0.5" value="1" aria-label="Equivalentes de Leche Semidescremada" style="width:56px;height:30px;box-sizing:border-box;text-align:center;border:1px solid #ddf5f6;border-radius:6px;background:#ddf5f6;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"></td>
+                  <td style="text-align:right;color:#0f1b2d">110.0</td><td style="text-align:right;color:#0f1b2d">9.0</td><td style="text-align:right;color:#0f1b2d">4.0</td><td style="text-align:right;padding-right:12px;color:#0f1b2d">12.0</td>
+                </tr>
+              
+                <tr style="border-top:1px solid #eef2f6">
+                  <td style="padding:4px 12px;font-weight:600"></td>
+                  <td style="color:#52607a">Entera</td>
+                  <td style="text-align:center;padding:4px"><input type="number" min="0" step="0.5" value="0" aria-label="Equivalentes de Leche Entera" style="width:56px;height:30px;box-sizing:border-box;text-align:center;border:1px solid #ddf5f6;border-radius:6px;background:#ddf5f6;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"></td>
+                  <td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;padding-right:12px;color:#52607a">0.0</td>
+                </tr>
+              
+                <tr style="border-top:1px solid #eef2f6">
+                  <td style="padding:4px 12px;font-weight:600"></td>
+                  <td style="color:#52607a">Con azúcar</td>
+                  <td style="text-align:center;padding:4px"><input type="number" min="0" step="0.5" value="0" aria-label="Equivalentes de Leche Con azúcar" style="width:56px;height:30px;box-sizing:border-box;text-align:center;border:1px solid #ddf5f6;border-radius:6px;background:#ddf5f6;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"></td>
+                  <td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;padding-right:12px;color:#52607a">0.0</td>
+                </tr>
+              
+                <tr style="border-top:1px solid #d5dce6">
+                  <td style="padding:4px 12px;font-weight:600">Aceites y grasas</td>
+                  <td style="color:#52607a">Sin proteína</td>
+                  <td style="text-align:center;padding:4px"><input type="number" min="0" step="0.5" value="7" aria-label="Equivalentes de Aceites y grasas Sin proteína" style="width:56px;height:30px;box-sizing:border-box;text-align:center;border:1px solid #ddf5f6;border-radius:6px;background:#ddf5f6;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"></td>
+                  <td style="text-align:right;color:#0f1b2d">315.0</td><td style="text-align:right;color:#0f1b2d">0.0</td><td style="text-align:right;color:#0f1b2d">35.0</td><td style="text-align:right;padding-right:12px;color:#0f1b2d">0.0</td>
+                </tr>
+              
+                <tr style="border-top:1px solid #eef2f6">
+                  <td style="padding:4px 12px;font-weight:600"></td>
+                  <td style="color:#52607a">Con proteína</td>
+                  <td style="text-align:center;padding:4px"><input type="number" min="0" step="0.5" value="2" aria-label="Equivalentes de Aceites y grasas Con proteína" style="width:56px;height:30px;box-sizing:border-box;text-align:center;border:1px solid #ddf5f6;border-radius:6px;background:#ddf5f6;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"></td>
+                  <td style="text-align:right;color:#0f1b2d">140.0</td><td style="text-align:right;color:#0f1b2d">6.0</td><td style="text-align:right;color:#0f1b2d">10.0</td><td style="text-align:right;padding-right:12px;color:#0f1b2d">6.0</td>
+                </tr>
+              
+                <tr style="border-top:1px solid #d5dce6">
+                  <td style="padding:4px 12px;font-weight:600">Azúcares</td>
+                  <td style="color:#52607a">Sin grasa</td>
+                  <td style="text-align:center;padding:4px"><input type="number" min="0" step="0.5" value="2" aria-label="Equivalentes de Azúcares Sin grasa" style="width:56px;height:30px;box-sizing:border-box;text-align:center;border:1px solid #ddf5f6;border-radius:6px;background:#ddf5f6;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"></td>
+                  <td style="text-align:right;color:#0f1b2d">80.0</td><td style="text-align:right;color:#0f1b2d">0.0</td><td style="text-align:right;color:#0f1b2d">0.0</td><td style="text-align:right;padding-right:12px;color:#0f1b2d">20.0</td>
+                </tr>
+              
+                <tr style="border-top:1px solid #eef2f6">
+                  <td style="padding:4px 12px;font-weight:600"></td>
+                  <td style="color:#52607a">Con grasa</td>
+                  <td style="text-align:center;padding:4px"><input type="number" min="0" step="0.5" value="0" aria-label="Equivalentes de Azúcares Con grasa" style="width:56px;height:30px;box-sizing:border-box;text-align:center;border:1px solid #ddf5f6;border-radius:6px;background:#ddf5f6;font:600 13px 'Plus Jakarta Sans',sans-serif;color:#0f1b2d"></td>
+                  <td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;color:#52607a">0.0</td><td style="text-align:right;padding-right:12px;color:#52607a">0.0</td>
+                </tr>
+              
+            </tbody>
+            <tfoot>
+              <tr style="border-top:2px solid #d5dce6;font-weight:700"><td style="padding:10px 12px" colspan="3">Total</td><td style="text-align:right;color:#1e7a45">2090.0</td><td style="text-align:right;color:#1e7a45">79.0</td><td style="text-align:right;color:#1e7a45">69.0</td><td style="text-align:right;padding-right:12px;color:#1e7a45">284.0</td></tr>
+              <tr style="color:#52607a"><td style="padding:4px 12px" colspan="3">Meta</td><td style="text-align:right">2087.7</td><td style="text-align:right">78.3</td><td style="text-align:right">69.6</td><td style="text-align:right;padding-right:12px">287.1</td></tr>
+              <tr><td style="padding:4px 12px 12px;color:#52607a" colspan="3">Adecuación</td><td style="text-align:right;font-weight:700;color:#1e7a45">100.1 %</td><td style="text-align:right;font-weight:700;color:#1e7a45">100.9 %</td><td style="text-align:right;font-weight:700;color:#1e7a45">99.2 %</td><td style="text-align:right;padding-right:12px;font-weight:700;color:#1e7a45">98.9 %</td></tr>
+            </tfoot>
+          </table>
+        </div>
+        <p style="margin:12px 0 0;font-size:13px;line-height:18px;color:#52607a">Celdas en aqua: captura del nutriólogo, en pasos de 0.5. Adecuación en verde entre 95 y 105 %. Valores por equivalente: SMAE.</p>
+      </section>
+    </div>
+  </main>
+</div>
+</body></html>
